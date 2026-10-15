@@ -1,4 +1,4 @@
-# Import necessary libraries
+# Import necessary libraries 
 import streamlit as st
 import numpy as np      
 from sklearn.model_selection import train_test_split
